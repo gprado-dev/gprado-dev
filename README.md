@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá! Eu sou Gustavo Prado 👋
 
-<!--
-**gprado-dev/gprado-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas no SENAI.
 
-Here are some ideas to get you started:
+💻 Atualmente desenvolvendo meus conhecimentos em lógica de programação, linguagem C e fundamentos de Banco de Dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e conhecimentos
+
+- Linguagem C
+- Lógica de programação
+- Algoritmos
+- Fundamentos de Banco de Dados
+- Git e GitHub (em aprendizado)
+
+### 📚 Atualmente estudando
+
+- Desenvolvimento de Sistemas
+- Estruturas de decisão e repetição
+- Vetores e matrizes
+- Fundamentos de programação
+- Banco de Dados
+
+### 🎯 Objetivo
+
+Evoluir constantemente como desenvolvedor, aprimorando meus conhecimentos, praticando programação e construindo projetos que contribuam para minha formação profissional.
+
+---
+
+📍 Igarapé - MG, Brasil
